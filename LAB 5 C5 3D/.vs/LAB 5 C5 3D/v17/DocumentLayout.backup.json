@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity project\\LAB 5 C5 3D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|d:\\unity project\\lab 5 c5 3d\\assets\\playerdetect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|solutionrelative:assets\\playerdetect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|d:\\unity project\\lab 5 c5 3d\\assets\\playermovement3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|solutionrelative:assets\\playermovement3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|D:\\unity project\\LAB 5 C5 3D\\assets\\pushobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B857A3-C5AA-BDE6-8A65-B07BE7DFD2E1}|Assembly-CSharp.csproj|solutionrelative:assets\\pushobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerDetect.cs",
+              "DocumentMoniker": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PlayerDetect.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerDetect.cs",
+              "ToolTip": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PlayerDetect.cs",
+              "RelativeToolTip": "Assets\\PlayerDetect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:11:59.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement3D.cs",
+              "DocumentMoniker": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PlayerMovement3D.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerMovement3D.cs",
+              "ToolTip": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PlayerMovement3D.cs",
+              "RelativeToolTip": "Assets\\PlayerMovement3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T15:52:16.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PushObject.cs",
+              "DocumentMoniker": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PushObject.cs",
+              "RelativeDocumentMoniker": "Assets\\PushObject.cs",
+              "ToolTip": "D:\\unity project\\LAB 5 C5 3D\\Assets\\PushObject.cs",
+              "RelativeToolTip": "Assets\\PushObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T13:54:37.702Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
